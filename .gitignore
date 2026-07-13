@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+logs/
+evaluation_result/detection_results.json
+.venv/
+.env
